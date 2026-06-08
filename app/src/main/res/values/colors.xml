@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#FF8FA3</color>
+    <color name="primary_dark">#E07080</color>
+    <color name="accent">#FFCE73</color>
+    <color name="background">#FFF8F0</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#3D2C35</color>
+    <color name="text_secondary">#A08090</color>
+    <color name="green">#7EC8A4</color>
+    <color name="nav_active">#FF8FA3</color>
+    <color name="nav_inactive">#C0A0B0</color>
+</resources>
